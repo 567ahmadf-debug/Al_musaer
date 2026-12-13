@@ -1,5 +1,2 @@
-// المفتاح العام لمُصدِر التراخيص (Ed25519) - مفتاح عام فقط، لا يوجد هنا أي سر.
-// يُستبدل بالمفتاح الذي تولّده أداة الإصدار: python issuer.py init
-// (تكتب الأداة ملفاً جاهزاً باسم vendor_public_key.dart انسخه فوق هذا الملف).
-// القيمة الافتراضية أدناه غير صالحة عمداً: لن يُفعَّل أي ترخيص قبل استبدالها.
-const String kVendorPublicKeyB64 = 'REPLACE_WITH_ISSUER_PUBLIC_KEY';
+const String kVendorPublicKeyB64 =
+    'h3kJtH3CSSKg9YYPq50cnxBzX6jDafpuXvyLfvo5+2k=';
