@@ -32,7 +32,7 @@ class AppState extends ChangeNotifier {
   String? licenseMessage;
   LicensePayload? license;
 
-  List<Category> categories = [];
+  List<ProductCategory> categories = [];
   List<Product> products = [];
   double rate = 0;
   String shopName = '';

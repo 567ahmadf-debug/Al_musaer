@@ -11,10 +11,10 @@ class CatalogRepository {
   final AppDatabase _db;
   final LicenseGuard _guard;
 
-  Future<List<Category>> categories() async {
+  Future<List<ProductCategory>> categories() async {
     await _guard.require();
     final rows = await _db.db.query('categories', orderBy: 'rowid ASC');
-    return rows.map(Category.fromMap).toList();
+    return rows.map(ProductCategory.fromMap).toList();
   }
 
   /// الأحدث أولاً (مثل unshift في HTML)

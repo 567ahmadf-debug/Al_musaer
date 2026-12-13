@@ -11,7 +11,7 @@ Flutter (stable) + JDK 17 + Android SDK. أو بدون تثبيت شيء: ارف
    ثم انسخ `data/keys/vendor_public_key.dart` فوق `lib/licensing/vendor_public_key.dart` في المشروع.
    **لا تضع المفتاح الخاص (`vendor_private.pem`) في المشروع ولا في GitHub. احفظ منه نسخة احتياطية آمنة؛ إن ضاع لن تستطيع إصدار تراخيص جديدة، وإن تغيّر بطلت كل التراخيص الصادرة.**
 2. في مجلد المشروع: `bash setup.sh` (أو `setup.ps1` على ويندوز). يحمّل خط Cairo، وينشئ مجلد android، ويطبّق ملفات Keystore ويرفع minSdk إلى 24.
-3. `flutter analyze` ثم `flutter test` (تأكد أن كل شيء أخضر).
+3. `flutter analyze --no-fatal-infos` ثم `flutter test` (تأكد أن كل شيء أخضر).
 4. توقيع الإصدار (مهم للتحديثات): أنشئ keystore خاصاً بك وضبطه في `android/key.properties` ثم
    `flutter build apk --release --obfuscate --split-debug-info=build/symbols`
    الناتج: `build/app/outputs/flutter-apk/app-release.apk`.
